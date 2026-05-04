@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"taskmanager.api.Exception"},{"l":"taskmanager.api.GUI"},{"l":"taskmanager.api.Main"},{"l":"taskmanager.api.Model"},{"l":"taskmanager.api.Service"}];updateSearchResults();
